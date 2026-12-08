@@ -2,10 +2,12 @@
 
 Code behind my ARC Prize 2026 entries on Kaggle.
 
-| Track | Leaderboard | Hardware and time limit | Description |
-|---|---|---|---|
-| ARC&#8209;AGI&#8209;3 | 58.59 (4th on the public leaderboard) | one RTX PRO 6000, 9 hours | [write-up](arc3/docs/writeup.md), also [on Kaggle](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/public-lb-4th) |
-| ARC&#8209;AGI&#8209;2 | 76.81 | four L4s, 12 hours | [arc2/README.md](arc2/README.md) |
+| Track | Final private LB | Public LB | Hardware and time limit | Description |
+|---|---|---|---|---|
+| ARC&#8209;AGI&#8209;3 | 56.68 (4th) | 58.59 (4th) | one RTX PRO 6000, 9 hours | [write-up](arc3/docs/writeup.md), also [on Kaggle](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/public-lb-4th) |
+| ARC&#8209;AGI&#8209;2 | no score: the selected run did not finish within the time limit | 76.81 | four L4s, 12 hours | [arc2/README.md](arc2/README.md) |
+
+Among all submissions, including ones not selected for final scoring, the best private-leaderboard scores were 62.25 on ARC-AGI-3 and 85.00 on ARC-AGI-2.
 
 Both entries run Intel's W4A16 AutoRound quantization of Qwen3.8-Flash-Next as an agent that works through a Python tool. The model itself is not trained; only the small MTP drafter used for speculative decoding is fine-tuned. Most of the work is in the inference engine and in how the harness shares it between tasks.
 
